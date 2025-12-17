@@ -3,10 +3,10 @@
 Here i document the programming languages i know and use. 
 
 ## Languages 
-- [C++](C++)
+- [C++](Cpp)
 - [Java](Java)
 - [Python](Python)
 - [Kotlin](Kotlin) 
-- [Javascript](Javascript)
+- [JavaScript](JavaScript)
 - [SQL](SQL)
 
