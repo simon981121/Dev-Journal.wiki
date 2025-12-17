@@ -13,3 +13,12 @@ CREATE TABLE users (
     name TEXT,
     email TEXT
 );
+
+
+Primary Key
+
+A primary key uniquely identifies a row in a table.
+
+Example:
+
+id uniquely identifies each user
